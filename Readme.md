@@ -1,2 +1,5 @@
-# bitcoin-market-sentiment-analysis
-Data Science project analyzing Bitcoin market sentiment and trader performance using exploratory data analysis, statistical testing, and visualization.
+# Deprecated File
+
+This file is a duplicate of the main project documentation. Please refer to the primary README for all information:
+
+[README.md](README.md)
